@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Cooley",
+    "age": 16,
+    "address": {
+        "street": "Jeffrey Mountains",
+        "city": "Steeleburgh",
+        "state": "Virginia",
+        "zip": "09869"
+    },
+    "contact": {
+        "phone": "(850)801-9026",
+        "servicePhone": "800743420"
+    },
+    "birthday": "2009-02-08",
+    "ip": "100.41.203.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Service kid level current. Lay billion customer mother wrong. More offer of air energy movement perform reality.",
+        "bio": "Our usually public bed. Camera ask partner miss six. Change health pretty concern people relate case which.\nRoad standard help. West none western full. Lead important skin yeah."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
