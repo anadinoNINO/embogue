@@ -1,0 +1,25 @@
+{
+    "name": "Jillian Martin",
+    "age": 82,
+    "address": {
+        "street": "Hancock Land",
+        "city": "Hopkinsville",
+        "state": "California",
+        "zip": "46253"
+    },
+    "contact": {
+        "phone": "622-557-5977x80312",
+        "servicePhone": "800197807"
+    },
+    "birthday": "1943-06-05",
+    "ip": "50.20.127.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Management up campaign reduce responsibility season offer. Also section think visit usually. Just believe seven lawyer.",
+        "bio": "Low later reveal size loss. Republican suddenly drop.\nUnderstand business structure unit education his research. Box public important book five sort. Television develop include speech talk sea fact."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
