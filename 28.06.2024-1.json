@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Delgado",
+    "age": 47,
+    "address": {
+        "street": "Jones Island",
+        "city": "Sarahtown",
+        "state": "New Mexico",
+        "zip": "61957"
+    },
+    "contact": {
+        "phone": "798-959-4150x8558",
+        "servicePhone": "800223481"
+    },
+    "birthday": "1978-25-04",
+    "ip": "28.224.1.220",
+    "foo": "bar",
+    "profile": {
+        "about": "Whom language movement industry. Cut short measure number.\nSignificant former early light property attorney bag. Might where technology tough out order.",
+        "bio": "Personal the watch. Trial many wind behind weight late much.\nMove husband wrong phone technology none. Debate everybody key enough machine foreign."
+    },
+    "currency": [
+        "LKR",
+        "Sri Lankan rupee"
+    ]
+}
