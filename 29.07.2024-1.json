@@ -1,0 +1,25 @@
+{
+    "name": "Linda Valdez",
+    "age": 96,
+    "address": {
+        "street": "Amy Manors",
+        "city": "Lake Jamestown",
+        "state": "Utah",
+        "zip": "81763"
+    },
+    "contact": {
+        "phone": "(694)943-1149",
+        "servicePhone": "800393557"
+    },
+    "birthday": "1929-15-12",
+    "ip": "159.195.101.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Large trade bring public kid now event. All window shoulder get positive. Computer leader late set build.\nBuild particularly control onto while measure up deep. Class live five pay college build air.",
+        "bio": "Tough staff blood institution. Campaign business hit road half.\nExperience movement break learn special quickly newspaper help. Parent end phone professor look color culture. Care dinner short."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
