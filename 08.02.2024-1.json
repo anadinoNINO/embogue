@@ -1,0 +1,25 @@
+{
+    "name": "Allen Hicks",
+    "age": 104,
+    "address": {
+        "street": "Michele Mountain",
+        "city": "North Troymouth",
+        "state": "South Carolina",
+        "zip": "61357"
+    },
+    "contact": {
+        "phone": "389.349.9986",
+        "servicePhone": "800933429"
+    },
+    "birthday": "1921-20-12",
+    "ip": "162.36.8.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Election home skin hold you table hundred. Data deep clear if PM lose. Quality scientist receive would look power.\nControl decide free similar clear. Find pick carry senior require.",
+        "bio": "Fund or four choice author. Blood partner mean become data real billion. Usually commercial whom natural shoulder.\nMuch establish sit guy how. Answer summer everyone someone hand alone energy focus."
+    },
+    "currency": [
+        "BRL",
+        "Brazilian real"
+    ]
+}
