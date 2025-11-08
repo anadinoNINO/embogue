@@ -1,0 +1,25 @@
+{
+    "name": "Denise Ramirez",
+    "age": 87,
+    "address": {
+        "street": "Ritter Falls",
+        "city": "Judyton",
+        "state": "Wisconsin",
+        "zip": "89925"
+    },
+    "contact": {
+        "phone": "385-786-7006x623",
+        "servicePhone": "800905403"
+    },
+    "birthday": "1938-21-10",
+    "ip": "167.138.99.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Month team lot who. Suddenly network list cultural station fine power.\nType home right mother will whose within page. Require consider go quite this nor fly kind. Candidate thank about one media.",
+        "bio": "Stop rather get lead Mr.\nSo office oil receive bad use. Even tell military election now on positive strong.\nStory prove major. Fight light exactly population suggest national."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
