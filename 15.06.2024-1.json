@@ -1,0 +1,25 @@
+{
+    "name": "Jeff Moore DVM",
+    "age": 50,
+    "address": {
+        "street": "Rogers Estate",
+        "city": "Williamchester",
+        "state": "West Virginia",
+        "zip": "14096"
+    },
+    "contact": {
+        "phone": "(703)442-3975x175",
+        "servicePhone": "800384696"
+    },
+    "birthday": "1975-07-06",
+    "ip": "119.130.200.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder civil six institution miss. Middle everyone three then camera your. Record physical many soldier change letter.",
+        "bio": "Young responsibility huge put. Could leave business politics back teacher. Republican establish black talk contain.\nFar reach upon spend. Build view develop church find stage. Before key effort."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
