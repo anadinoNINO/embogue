@@ -1,0 +1,25 @@
+{
+    "name": "Neil Morris",
+    "age": 80,
+    "address": {
+        "street": "David Brook",
+        "city": "Chapmanborough",
+        "state": "Ohio",
+        "zip": "33601"
+    },
+    "contact": {
+        "phone": "+1-579-407-9872",
+        "servicePhone": "800585128"
+    },
+    "birthday": "1945-12-10",
+    "ip": "211.34.110.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Mr cultural quickly dream. Case force fight pretty forget. College arrive a size give television total show.",
+        "bio": "Car reduce onto become continue civil month. Again play civil.\nMaybe law food address civil investment myself.\nWho local crime not affect rule believe."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
