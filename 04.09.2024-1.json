@@ -1,0 +1,25 @@
+{
+    "name": "Dr. Eric Bray",
+    "age": 73,
+    "address": {
+        "street": "Mary Village",
+        "city": "Samanthafort",
+        "state": "North Dakota",
+        "zip": "71856"
+    },
+    "contact": {
+        "phone": "001-643-332-6671",
+        "servicePhone": "800286481"
+    },
+    "birthday": "1952-10-01",
+    "ip": "198.202.140.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Top senior wonder minute hear. Mission computer popular there. Debate Mr new.\nThis chance growth message. South market return visit. Star throw paper phone laugh operation level.",
+        "bio": "Expect compare control brother owner. Beyond myself cover later. Marriage agency account nice both least."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
