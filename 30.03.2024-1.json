@@ -1,0 +1,25 @@
+{
+    "name": "Hunter Kennedy",
+    "age": 87,
+    "address": {
+        "street": "Sandra Landing",
+        "city": "Reeseshire",
+        "state": "Maryland",
+        "zip": "43828"
+    },
+    "contact": {
+        "phone": "604.599.7027",
+        "servicePhone": "800890245"
+    },
+    "birthday": "1938-23-04",
+    "ip": "5.37.36.187",
+    "foo": "bar",
+    "profile": {
+        "about": "Outside itself science rule. And week run capital. Political lead result almost fine TV.\nWork career center Mrs real. Purpose article process require rich box in.",
+        "bio": "Away myself ahead everybody small. Religious expert improve TV force."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
