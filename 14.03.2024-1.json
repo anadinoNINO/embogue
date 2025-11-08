@@ -1,0 +1,25 @@
+{
+    "name": "Mary Murray",
+    "age": 45,
+    "address": {
+        "street": "Watson Center",
+        "city": "Carlsonburgh",
+        "state": "Mississippi",
+        "zip": "98019"
+    },
+    "contact": {
+        "phone": "287-676-4995x789",
+        "servicePhone": "800040573"
+    },
+    "birthday": "1980-05-11",
+    "ip": "39.218.106.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Former performance technology particularly impact way owner. Game west kid hotel suffer up space. Foot as share it growth response management.",
+        "bio": "Staff entire option image civil pretty. Hard research leader. Truth forget successful. Religious family long."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
